@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=2, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body style="background-color: aqua;">
+     
+
+    <div class="logo">
+        <img src="c:\Users\DUSENGEDIVINE\Downloads\OIP (4).webp" width="100px" height="100px" />
+    </div>
+<div class="big">
+    <div class="small1">
+        <div class="small2">
+    <form class="form">
+   <label for="">full name</label>
+   <input type="text" placeholder="eg:rosine akeza" required><br><br>
+   <label for="">phone</label>
+   <input type="tel" placeholder="phone number" required><br><br>
+   <label for="">email</label>
+   <input type="email" placeholder="your email"required><br><br>
+   <label for="">choose Services</label>
+   <select name="" id="">
+    <option value="Treatment">Treatment</option>
+    <option value="Laboratory">Laboratory</option>
+    <option value="Vaccination">Vaccination</option>
+   </select><br><br>
+   <label for="">prefered date</label>
+   <input type="date" required><br><br>
+   <label for="">prefered time</label>
+   <input type="time" required><br><br>
+   <button type="submit" id="submit" onclick="msg()"> send message</button>
+   <button type="reset"> resetform</button>
+   <button type="button"><a href="Home.html">back</a></button>
+</form>
+        </div>
+    </div>
+</div>
+
+<script>
+const submit = document.getElementById("submit");
+
+
+
+function msg (){
+   return alert("thank you for booking appointment");
+}
+</script>
+</body>
+</html>

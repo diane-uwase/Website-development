@@ -1,0 +1,258 @@
+.big {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.small1 {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 24px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.small1:hover {
+    transform: translateY(-5px);
+}
+
+.small2 {
+    padding: 40px 35px;
+}
+
+/* Form Styling */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* Labels */
+.form label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 2px;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+}
+
+.form label:first-of-type {
+    margin-top: 0;
+}
+
+/* Input Fields */
+.form input,
+.form select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    background-color: #f8fafc;
+    outline: none;
+}
+
+.form input:focus,
+.form select:focus {
+    border-color: #667eea;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form input:hover,
+.form select:hover {
+    border-color: #cbd5e1;
+}
+
+/* Placeholder Styling */
+.form input::placeholder {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* Select Dropdown */
+.form select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2364748b'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 20px;
+}
+
+/* Date & Time Inputs */
+input[type="date"],
+input[type="time"] {
+    cursor: pointer;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator:hover,
+input[type="time"]::-webkit-calendar-picker-indicator:hover {
+    opacity: 1;
+}
+
+/* Button Container Styling */
+.form br {
+    display: none;
+}
+
+/* Buttons */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    margin-top: 10px;
+}
+
+#submit {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -5px rgba(102, 126, 234, 0.4);
+}
+
+#submit:active {
+    transform: translateY(0);
+}
+
+button[type="reset"] {
+    background-color: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    margin-left: 12px;
+}
+
+button[type="reset"]:hover {
+    background-color: #e2e8f0;
+    transform: translateY(-2px);
+}
+
+button[type="reset"]:active {
+    transform: translateY(0);
+}
+
+/* Button Group */
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Responsive Design */
+@media (max-width: 550px) {
+    .small2 {
+        padding: 30px 20px;
+    }
+    
+    .big {
+        max-width: 95%;
+    }
+    
+    button {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+    
+    button[type="reset"] {
+        margin-left: 8px;
+    }
+    
+    .logo img {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+/* For very small screens */
+@media (max-width: 400px) {
+    .small2 {
+        padding: 20px 15px;
+    }
+    
+    .form input,
+    .form select {
+        padding: 10px 12px;
+    }
+    
+    .form label {
+        font-size: 13px;
+    }
+}
+
+/* Custom styling for required fields */
+.form input:required,
+.form select:required {
+    border-left: 3px solid #667eea;
+}
+
+/* Success/Error States (optional) */
+.form input:invalid:not(:placeholder-shown) {
+    border-color: #f56565;
+}
+
+.form input:valid:not(:placeholder-shown) {
+    border-color: #48bb78;
+}
+
+/* Smooth appearance for all elements */
+.form input,
+.form select,
+button {
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+/* Restore default appearance for date/time inputs */
+input[type="date"],
+input[type="time"] {
+    -webkit-appearance: auto;
+    appearance: auto;
+}
+
+/* Additional spacing for better readability */
+.form label:not(:first-of-type) {
+    margin-top: 8px;
+}
+
+/* Button wrapper to keep buttons side by side */
+.form {
+    position: relative;
+}
+
+/* Make buttons responsive on small screens */
+@media (max-width: 450px) {
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+    
+    button[type="reset"] {
+        margin-left: 0;
+    }
+}
+
+/* Smooth focus ring for accessibility */
+button:focus,
+input:focus,
+select:focus {
+    outline: none;
+    ring: 2px solid #667eea;
+    ring-offset: 2px;
+}
